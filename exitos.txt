@@ -1,0 +1,13 @@
+<h2>Éxitos Musicales</h2>
+<img src="imagen1.png" alt="Natanael Cano en el estudio" class="imagen1.png">
+<p>Natanael Cano ha producido numerosos éxitos que han alcanzado millones de reproducciones en plataformas digitales. Algunos de sus temas más destacados incluyen:</p>
+<ul>
+  <li><strong>"Amor Tumbado"</strong> - Uno de sus primeros grandes éxitos que lo dio a conocer masivamente</li>
+  <li><strong>"El Drip"</strong> - Canción que popularizó el término "corridos tumbados"</li>
+  <li><strong>"Arriba"</strong> - Colaboración con Ovi que acumula millones de vistas en YouTube</li>
+  <li><strong>"Porte Exuberante"</strong> - Otro éxito que muestra su estilo característico</li>
+  <li><strong>"Brillo"</strong> - Demostrando su versatilidad musical</li>
+  <li><strong>"Soy el Nata"</strong> - Himno personal que refleja su confianza y estilo de vida</li>
+</ul>
+<p>Su música ha trascendido fronteras, llegando a públicos diversos y estableciendo récords en plataformas de streaming. Natanael Cano continúa innovando y produciendo nueva música que mantiene a sus seguidores expectantes.</p>
+<p>Además de sus éxitos individuales, ha colaborado con artistas como Bad Bunny, Ovi, Dan Sánchez y otros, expandiendo su influencia en diferentes géneros musicales.</p>

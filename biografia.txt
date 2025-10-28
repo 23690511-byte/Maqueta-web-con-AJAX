@@ -1,0 +1,6 @@
+<h2>Biografía de Natanael Cano</h2>
+<img src="images/nata1.jpg" alt="Natanael Cano" class="artist-image">
+<p>Natanael Rubén Cano Monge, conocido artísticamente como Natanael Cano, es un cantante y compositor mexicano nacido el 27 de marzo de 2001 en Hermosillo, Sonora. Es reconocido como uno de los principales exponentes del "corridos tumbados", un subgénero que fusiona los corridos tradicionales mexicanos con elementos del trap y hip-hop.</p>
+<p>Cano comenzó su carrera musical a una edad temprana, aprendiendo a tocar la guitarra de manera autodidacta. Su estilo innovador y letras que reflejan la realidad de las calles le han valido tanto reconocimiento como controversia.</p>
+<p>Con un estilo único que rompe con los esquemas tradicionales de la música regional mexicana, Natanael Cano ha logrado posicionarse como uno de los artistas jóvenes más influyentes del género, atrayendo a una audiencia más joven hacia la música regional.</p>
+<p>Su música ha generado un movimiento cultural que ha trascendido fronteras, llevando los sonidos mexicanos a nuevas audiencias internacionales y revitalizando el género de los corridos para las nuevas generaciones.</p>

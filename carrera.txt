@@ -1,0 +1,13 @@
+<h2>Carrera Musical</h2>
+<img src="imagen2.png" alt="Natanael Cano en concierto" class="artist-image">
+<p>Natanael Cano comenzó su carrera en 2018 con el lanzamiento de su primer sencillo "El de los lentes Gucci". Sin embargo, fue en 2019 cuando alcanzó la fama con su álbum "Corridos Tumbados", que incluía éxitos como "El Drip" y "Amor Tumbado".</p>
+<p>Su estilo innovador, que fusiona el corrido tradicional con elementos del trap y hip-hop, generó tanto admiración como controversia en el mundo de la música regional mexicana. A pesar de las críticas, su popularidad continuó creciendo, especialmente entre el público joven.</p>
+<p>En 2020, Cano firmó con la disquera Rancho Humilde y lanzó su álbum "Trap Tumbado", consolidando su posición en la escena musical. Su colaboración con Bad Bunny en la canción "Soy el Diablo" remasterizada amplió aún más su alcance internacional.</p>
+<p>Actualmente, Natanael Cano es considerado uno de los artistas más influyentes en la evolución del regional mexicano, abriendo camino para una nueva generación de músicos que mezclan géneros tradicionales con sonidos contemporáneos.</p>
+<ul>
+  <li><strong>2018:</strong> Primer sencillo "El de los lentes Gucci"</li>
+  <li><strong>2019:</strong> Lanzamiento de "Corridos Tumbados"</li>
+  <li><strong>2020:</strong> Firma con Rancho Humilde y álbum "Trap Tumbado"</li>
+  <li><strong>2021:</strong> Colaboración con Bad Bunny</li>
+  <li><strong>2022-presente:</strong> Giras internacionales y nuevos lanzamientos</li>
+</ul>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natanael Cano - Sitio Oficial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">NATANAEL CANO</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Música</a></li>
+                    <li><a href="#">Conciertos</a></li>
+                    <li><a href="#">Tienda</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container content-wrapper">
+        <!-- Aside with buttons -->
+        <aside>
+            <h2>Información</h2>
+            <div class="btn-container">
+                <button class="content-btn active" data-target="biografia">Biografía</button>
+                <button class="content-btn" data-target="carrera">Carrera Musical</button>
+                <button class="content-btn" data-target="exitos">Éxitos</button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main>
+            <div id="biografia" class="content-section active">
+                <h2>Biografía de Natanael Cano</h2>
+                <img src="imagen3.png" alt="Natanael Cano" class="artist-image">
+                <p>Natanael Rubén Cano Monge, conocido artísticamente como Natanael Cano, es un cantante y compositor mexicano nacido el 27 de marzo de 2001 en Hermosillo, Sonora. Es reconocido como uno de los principales exponentes del "corridos tumbados", un subgénero que fusiona los corridos tradicionales mexicanos con elementos del trap y hip-hop.</p>
+                <p>Cano comenzó su carrera musical a una edad temprana, aprendiendo a tocar la guitarra de manera autodidacta. Su estilo innovador y letras que reflejan la realidad de las calles le han valido tanto reconocimiento como controversia.</p>
+                <p>Con un estilo único que rompe con los esquemas tradicionales de la música regional mexicana, Natanael Cano ha logrado posicionarse como uno de los artistas jóvenes más influyentes del género, atrayendo a una audiencia más joven hacia la música regional.</p>
+            </div>
+
+            <div id="carrera" class="content-section">
+                <!-- Content loaded via AJAX -->
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Cargando información...</p>
+                </div>
+            </div>
+
+            <div id="exitos" class="content-section">
+                <!-- Content loaded via AJAX -->
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Cargando información...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="YouTube">▶️</a>
+                <a href="#" aria-label="Spotify">🎵</a>
+            </div>
+            <p>&copy; 2023 Natanael Cano. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
